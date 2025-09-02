@@ -96,4 +96,4 @@ void playAddition()
     string gameRecord = $"Addition game: {correctAnswers}/{questionNumber}";
     gameHistory.Add(gameRecord);
 }
-// next is the division/ multiplication and subtraction modes; just copy past the addition method and make changes
+// next is the division/ multiplication and subtraction modes; just copy past the addition method and make changess
