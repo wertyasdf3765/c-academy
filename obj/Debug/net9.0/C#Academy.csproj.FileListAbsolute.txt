@@ -1,0 +1,14 @@
+C:\Users\User\OneDrive\Desktop\C#Academy\bin\Debug\net9.0\C#Academy.exe
+C:\Users\User\OneDrive\Desktop\C#Academy\bin\Debug\net9.0\C#Academy.deps.json
+C:\Users\User\OneDrive\Desktop\C#Academy\bin\Debug\net9.0\C#Academy.runtimeconfig.json
+C:\Users\User\OneDrive\Desktop\C#Academy\bin\Debug\net9.0\C#Academy.dll
+C:\Users\User\OneDrive\Desktop\C#Academy\bin\Debug\net9.0\C#Academy.pdb
+C:\Users\User\OneDrive\Desktop\C#Academy\obj\Debug\net9.0\C#Academy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Desktop\C#Academy\obj\Debug\net9.0\C#Academy.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Desktop\C#Academy\obj\Debug\net9.0\C#Academy.AssemblyInfo.cs
+C:\Users\User\OneDrive\Desktop\C#Academy\obj\Debug\net9.0\C#Academy.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Desktop\C#Academy\obj\Debug\net9.0\C#Academy.dll
+C:\Users\User\OneDrive\Desktop\C#Academy\obj\Debug\net9.0\refint\C#Academy.dll
+C:\Users\User\OneDrive\Desktop\C#Academy\obj\Debug\net9.0\C#Academy.pdb
+C:\Users\User\OneDrive\Desktop\C#Academy\obj\Debug\net9.0\C#Academy.genruntimeconfig.cache
+C:\Users\User\OneDrive\Desktop\C#Academy\obj\Debug\net9.0\ref\C#Academy.dll
