@@ -23,6 +23,8 @@ do
             break;
         case 4:
             Console.WriteLine("Let's do division!");
+            playDivision();
+            Console.WriteLine("Thanks for playing!");
             break;
         case 5:
             for (int i = 0; i < gameHistory.Count; i++)
@@ -144,10 +146,72 @@ void playSubtraction()
         {
             Console.WriteLine($"That was incorrect. The correct answer was {difference}");
         }
-            
+
     }
 
     Console.WriteLine($"\nFinal score: {correctAnswers}/{questionNumber}");
     string gameRecord = $"Subtraction game: {correctAnswers}/{questionNumber}";
+    gameHistory.Add(gameRecord);
+}
+
+void playDivision()
+{
+    Random random = new Random();
+    Console.WriteLine("You have 5 questions to answer?");
+    int correctAnswers = 0;
+    int questionNumber = 0;
+    int quotient = 0;
+
+    for (int i = 0; i < 5; i++)
+    {
+
+        int firstNumber;
+        int secondNumber;
+        int userAnswer = 0;
+        questionNumber = i + 1;
+
+        do
+        {
+            firstNumber = random.Next(1, 100);
+            secondNumber = random.Next(1, 100);
+            quotient = firstNumber / secondNumber;
+        } while (firstNumber % secondNumber != 0);
+
+        Console.WriteLine($"Question #{questionNumber}\n");
+        Console.WriteLine($"What is {firstNumber} / {secondNumber}?");
+
+        key = false;
+        do
+        {
+            try
+            {
+                userAnswer = int.Parse(Console.ReadLine()!);
+                key = true;
+            }
+            catch (ArgumentNullException)
+            {
+                Console.WriteLine("Please enter a valid input.");
+            }
+            catch (System.FormatException)
+            {
+                Console.WriteLine("Please enter a number.");
+            }
+        } while (key == false);
+
+        if (userAnswer == quotient)
+        {
+            Console.WriteLine("Yes! That's correct");
+            correctAnswers++;
+        }
+
+        else
+        {
+            Console.WriteLine($"That was incorrect. The correct answer was {quotient}");
+        }
+
+    }
+
+    Console.WriteLine($"\nFinal score: {correctAnswers}/{questionNumber}");
+    string gameRecord = $"Division game: {correctAnswers}/{questionNumber}";
     gameHistory.Add(gameRecord);
 }
