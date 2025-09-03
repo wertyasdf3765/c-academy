@@ -15,6 +15,8 @@ do
             break;
         case 2:
             Console.WriteLine("Let's do subtraction!");
+            playSubtraction();
+            Console.WriteLine("Thanks for playing");
             break;
         case 3:
             Console.WriteLine("Let's do multiplication!");
@@ -37,7 +39,6 @@ do
     }
 } while (key == true);
 
-// Addition Method
 void playAddition()
 {
     Random random = new Random();
@@ -52,7 +53,6 @@ void playAddition()
         int secondNumber = random.Next(1000);
         int sum = firstNumber + secondNumber;
         int userAnswer = 0;
-        correctAnswers = 0;
         questionNumber = i + 1;
 
         Console.WriteLine($"Question #{questionNumber}\n");
@@ -96,4 +96,58 @@ void playAddition()
     string gameRecord = $"Addition game: {correctAnswers}/{questionNumber}";
     gameHistory.Add(gameRecord);
 }
-// next is the division/ multiplication and subtraction modes; just copy past the addition method and make changess
+
+void playSubtraction()
+{
+    Random random = new Random();
+    Console.WriteLine("You have 5 questions to answer?");
+    int correctAnswers = 0;
+    int questionNumber = 0;
+
+    for (int i = 0; i < 5; i++)
+    {
+
+        int firstNumber = random.Next(1000);
+        int secondNumber = random.Next(1000);
+        int difference = firstNumber - secondNumber;
+        int userAnswer = 0;
+        questionNumber = i + 1;
+
+        Console.WriteLine($"Question #{questionNumber}\n");
+        Console.WriteLine($"What is the difference of {firstNumber} minus {secondNumber}?");
+
+        key = false;
+        do
+        {
+            try
+            {
+                userAnswer = int.Parse(Console.ReadLine()!);
+                key = true;
+            }
+            catch (ArgumentNullException)
+            {
+                Console.WriteLine("Please enter a valid input.");
+            }
+            catch (System.FormatException)
+            {
+                Console.WriteLine("Please enter a number.");
+            }
+        } while (key == false);
+
+        if (userAnswer == difference)
+        {
+            Console.WriteLine("Yes! That's correct");
+            correctAnswers = correctAnswers + 1;
+        }
+
+        else
+        {
+            Console.WriteLine($"That was incorrect. The correct answer was {difference}");
+        }
+            
+    }
+
+    Console.WriteLine($"\nFinal score: {correctAnswers}/{questionNumber}");
+    string gameRecord = $"Subtraction game: {correctAnswers}/{questionNumber}";
+    gameHistory.Add(gameRecord);
+}
